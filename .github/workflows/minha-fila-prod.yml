@@ -1,0 +1,19 @@
+name: Minha Primeira Linha de Produção
+
+on:
+    push:
+        branches: [ master ]
+
+jobs:
+    build-e-teste:
+        runs-on: ubuntu-lastest
+
+        steps:
+            - name: 1. Pegar o chassi do veiculo
+              uses: actions/checkout@v3
+
+            - name: 2. Estação de Build
+              run: echo "Construindo o projeto"
+
+            - name: 3. Estação de Teste
+              run: echo "Rodando os testes de integração"
